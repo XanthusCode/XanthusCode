@@ -1,0 +1,22 @@
+{
+  "name": "xanthuscode-profile",
+  "private": true,
+  "type": "module",
+  "description": "Animated SVG cards for the GitHub profile README",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "check": "node profile/check.mjs",
+    "preview": "node profile/preview.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs && node profile/check.mjs"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

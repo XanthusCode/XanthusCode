@@ -1,0 +1,94 @@
+{
+  "username": "XanthusCode",
+  "name": "JOHAN",
+  "role": "Self-taught software developer working toward full stack",
+  "location": "Colombia · UTC-5",
+
+  "photo": {
+    "file": "photo.png",
+    "crop": { "left": 0.2, "top": 0.1, "size": 0.62 },
+    "backgroundTolerance": 70
+  },
+
+  "about": [
+    { "message": "feat: building REST APIs with Java & Spring Boot", "date": "today" },
+    { "message": "learn: C# and .NET, one small project at a time", "date": "this week" },
+    { "message": "ship: Finanzas_App, a personal finance tracker in Vue", "date": "last month" },
+    { "message": "init: first commit, learning to code on my own", "date": "2022" }
+  ],
+
+  "stack": [
+    { "name": "Java", "icon": "java" },
+    { "name": "Spring", "icon": "spring" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Vue", "icon": "vuedotjs" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Bootstrap", "icon": "bootstrap" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "VS Code", "icon": "vscode" }
+  ],
+
+  "projects": [
+    {
+      "name": "ecommerce-Backend",
+      "url": "https://github.com/XanthusCode/ecommerce-Backend",
+      "description": "E-commerce REST backend built with Java and Spring Boot.",
+      "language": "Java",
+      "tags": ["spring-boot", "rest-api", "backend"]
+    },
+    {
+      "name": "Finanzas_App",
+      "url": "https://github.com/XanthusCode/Finanzas_App",
+      "description": "Personal finance tracker app built with Vue.",
+      "language": "Vue",
+      "tags": ["vue", "finance", "frontend"]
+    },
+    {
+      "name": "airport",
+      "url": "https://github.com/XanthusCode/airport",
+      "description": "Airport management system in Java with a relational database.",
+      "language": "Java",
+      "tags": ["hexagonal", "mysql"]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/XanthusCode/Portfolio",
+      "description": "My personal developer portfolio website.",
+      "language": "CSS",
+      "tags": ["react", "portfolio"]
+    }
+  ],
+
+  "links": [
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/johan-alexander-garcia/" },
+    { "label": "Portfolio", "icon": "vercel", "url": "https://johancampos.vercel.app/" },
+    { "label": "Email", "icon": "mail", "url": "mailto:garciacamposjohan18@gmail.com" }
+  ],
+
+  "theme": {
+    "light": {
+      "background": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "face": ["#4A0507", "#7A090D", "#9A0B10", "#C40F15", "#E1141A", "#F08A80", "#F7C6BF"]
+    },
+    "dark": {
+      "background": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "face": ["#3A0B0E", "#5A0D12", "#7A1016", "#9A1218", "#E1141A", "#FF5A5E", "#FFA3A5"]
+    }
+  }
+}
